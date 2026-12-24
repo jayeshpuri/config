@@ -1,0 +1,110 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 8,
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "idle_inhibitor",
+        "cpu",
+        "memory",
+        "custom/gpu",
+        "temperature",
+        "backlight",
+        "pulseaudio",
+        "network",
+        "bluetooth",
+        "battery",
+        "tray"
+    ],
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{id}",
+        "on-click": "activate",
+        "sort-by-number": true
+    },
+    "clock": {
+        "format": "<b>{:%a %b %d  %I:%M %p}</b>"
+    },
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": {
+            "activated": "◉",
+            "deactivated": "○"
+        },
+        "tooltip-format-activated": "Idle inhibitor on — screen won't lock",
+        "tooltip-format-deactivated": "Idle inhibitor off"
+    },
+    "cpu": {
+        "format": "CPU {usage}%",
+        "interval": 5,
+        "tooltip": false
+    },
+    "memory": {
+        "format": "MEM {percentage}%",
+        "interval": 5,
+        "tooltip-format": "{used:0.1f}GiB / {total:0.1f}GiB"
+    },
+    "custom/gpu": {
+        "exec": "if [ \"$(cat /sys/bus/pci/devices/0000:01:00.0/power/runtime_status 2>/dev/null)\" = \"suspended\" ]; then echo '0'; else nvidia-smi --query-gpu=utilization.gpu --format=csv,noheader,nounits 2>/dev/null || echo '0'; fi",
+        "format": "GPU {}%",
+        "interval": 5,
+        "tooltip": false
+    },
+    "temperature": {
+        "critical-threshold": 85,
+        "format": "TMP {temperatureC}°C",
+        "interval": 5
+    },
+    "backlight": {
+        "format": "☼ {percent}%",
+        "on-scroll-up": "~/.config/hypr/scripts/osd.sh brightness-up",
+        "on-scroll-down": "~/.config/hypr/scripts/osd.sh brightness-down"
+    },
+    "pulseaudio": {
+        "format": "VOL {volume}%",
+        "format-muted": "MUTED",
+        "on-click": "~/.config/hypr/scripts/osd.sh volume-mute",
+        "on-scroll-up": "~/.config/hypr/scripts/osd.sh volume-up",
+        "on-scroll-down": "~/.config/hypr/scripts/osd.sh volume-down",
+        "tooltip-format": "{desc}"
+    },
+    "network": {
+        "interface": "wl*",
+        "format-wifi": "",
+        "format-ethernet": "󰈀  Connected",
+        "format-disconnected": "󰤮",
+        "tooltip-format": "{ifname}: {ipaddr}/{cidr}",
+        "on-click": "kitty -e nmtui"
+    },
+    "bluetooth": {
+        "format": " {status}",
+        "format-connected": " Connected",
+        "tooltip-format-connected": "{device_alias}",
+        "format-disabled": "󰂲 Off",
+        "on-click": "blueman-manager"
+    },
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "BAT {capacity}%",
+        "format-charging": "CHG {capacity}%",
+        "format-full": "FULL {capacity}%",
+        "tooltip-format": "{capacity}% — {time}"
+    },
+    "tray": {
+        "icon-size": 16,
+        "spacing": 10
+    }
+}

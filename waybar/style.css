@@ -1,0 +1,82 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: rgba(10, 10, 10, 0.88);
+    color: #e8e8e8;
+    border-radius: 2px;
+    border-bottom: 2px solid rgba(200, 0, 0, 0.8);
+    box-shadow: 0 1px 8px rgba(255, 20, 20, 0.45);
+}
+
+/* Workspaces */
+#workspaces button {
+    padding: 0 8px;
+    color: #4d4d4d;
+    font-size: 10px;
+    border-radius: 2px;
+}
+
+#workspaces button.active {
+    color: #ff2b2b;
+    text-shadow: 0 0 6px rgba(255, 40, 40, 0.7);
+}
+
+#workspaces button:hover {
+    color: #b33;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Clock */
+#clock {
+    color: #e8e8e8;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+/* System Indicators */
+#idle_inhibitor, #cpu, #custom-gpu, #temperature, #memory, #backlight, #pulseaudio, #network, #bluetooth, #battery, #tray {
+    padding: 0 10px;
+    color: #cccccc;
+    border-left: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#idle_inhibitor { color: #999999; }
+#idle_inhibitor.activated { color: #ff2b2b; }
+#cpu { color: #999999; }
+#memory { color: #999999; }
+#pulseaudio { color: #999999; }
+#pulseaudio.muted { color: #a8341f; }
+#network { color: #999999; }
+#bluetooth { color: #999999; }
+#battery { color: #d4d0c8; }
+#backlight,
+#custom-gpu,
+#temperature { color: #999999; }
+
+#temperature.critical { color: #ff3333; }
+#battery.warning { color: #a8341f; }
+#battery.critical { color: #ff3333; }
+#battery.charging { color: #ffffff; font-weight: bold; }
+#battery.charging.critical { color: #ffffff; }
+
+#tray {
+    border-left: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Tooltips - default GTK light theme was clashing hard with the rest
+   of the rice, so this pulls them into the same black/red/grey palette */
+tooltip {
+    background-color: rgba(10, 10, 10, 0.95);
+    border: 1px solid rgba(139, 0, 0, 0.6);
+    border-radius: 2px;
+}
+
+tooltip label {
+    color: #e8e8e8;
+}

@@ -1,0 +1,41 @@
+/* Berserk rice overrides for swaync (SwayNotificationCenter).
+   swaync's system defaults are kept for behavior/layout; this file
+   only reskins colors so notifications and the volume/brightness
+   OSD match the red/black/white palette used across the rest of
+   the rice (waybar, wofi, hyprlock, wlogout). */
+
+:root {
+  --cc-bg: rgba(10, 10, 10, 0.92);
+  --noti-border-color: rgba(139, 0, 0, 0.5);
+  --noti-bg: 15, 15, 15;
+  --noti-bg-alpha: 0.92;
+  --noti-bg-darker: rgb(10, 10, 10);
+  --noti-bg-hover: rgb(26, 12, 12);
+  --noti-bg-focus: rgba(30, 10, 10, 0.8);
+  --noti-close-bg: rgba(139, 0, 0, 0.5);
+  --noti-close-bg-hover: rgba(200, 0, 0, 0.8);
+  --text-color: #e8e8e8;
+  --bg-selected: #a8341f;
+  --border: 1px solid rgba(139, 0, 0, 0.5);
+  --border-radius: 2px;
+  --notification-shadow: 0 0 14px rgba(255, 20, 20, 0.35);
+}
+
+.control-center {
+  background: var(--cc-bg);
+  border: var(--border);
+}
+
+/* Volume/brightness OSD progress bar */
+.notification-row .notification-background .notification .notification-default-action .notification-content progressbar trough {
+  min-height: 6px;
+  border-radius: 2px;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.notification-row .notification-background .notification .notification-default-action .notification-content progressbar trough progress {
+  min-height: 6px;
+  border-radius: 2px;
+  background-color: #ff2b2b;
+  background-image: none;
+}
