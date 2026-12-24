@@ -1,0 +1,46 @@
+/**
+ * @name Space Shuttle Blue
+ * @description Deep space black with electric thruster blue accents.
+ * @author Custom
+ * @version 1.0.0
+ */
+
+.theme-dark {
+    /* Core Backgrounds (Deep Space Black) */
+    --bg-overlay-app-frame: #050812;
+    --background-primary: #070b18;
+    --background-secondary: #050812;
+    --background-secondary-alt: #04060e;
+    --background-tertiary: #03050a;
+    --background-floating: #090e1f;
+    --channeltextarea-background: #0b1126;
+
+    /* Interactive & Hover States */
+    --background-modifier-hover: rgba(40, 100, 255, 0.14);
+    --background-modifier-active: rgba(40, 100, 255, 0.24);
+    --background-modifier-selected: rgba(40, 100, 255, 0.30);
+    --background-modifier-accent: rgba(40, 100, 255, 0.22);
+
+    /* Electric Blue Accents & Focus */
+    --brand-experiment: #2864ff;
+    --brand-experiment-560: #1e50d8;
+    --brand-experiment-600: #163eb0;
+    --focus-primary: #2864ff;
+    --text-link: #78b9ff;
+
+    /* Ice-White Typography */
+    --text-normal: #ebf2ff;
+    --text-muted: #7f94bd;
+    --header-primary: #ffffff;
+    --header-secondary: #a8bee6;
+    --channels-default: #8da2cc;
+    --interactive-normal: #b8ccf0;
+    --interactive-hover: #ebf2ff;
+    --interactive-active: #ffffff;
+
+    /* Scrollbars */
+    --scrollbar-thin-thumb: #16285c;
+    --scrollbar-thin-track: transparent;
+    --scrollbar-auto-thumb: #16285c;
+    --scrollbar-auto-track: #04060e;
+}

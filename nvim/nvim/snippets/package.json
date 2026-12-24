@@ -1,0 +1,11 @@
+{
+  "name": "404 CP Snippet",
+  "contributes": {
+    "snippets": [
+      {
+        "language": "cpp",
+        "path": "./cpp.json"
+      }
+    ]
+  }
+}
