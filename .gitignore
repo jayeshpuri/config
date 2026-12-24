@@ -1,0 +1,13 @@
+*
+
+!.gitignore
+!fastfetch/
+!hypr/
+!kitty/
+!nvim/
+!swaync/
+!vesktop/
+!waybar/
+!wlogout/
+!wofi/
+!zapfast/themes/
