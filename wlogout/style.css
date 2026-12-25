@@ -46,21 +46,20 @@ button:focus-visible {
     outline-style: none;
 }
 
-
 #lock {
-    background-image: image(url("/usr/share/wlogout/w-icons/lock.png"));
+    background-image: url("file:///usr/share/wlogout/w-icons/lock.png");
 }
 #logout {
-    background-image: image(url("/usr/share/wlogout/w-icons/logout.png"));
+    background-image: url("file:///usr/share/wlogout/w-icons/logout.png");
 }
 #suspend {
-    background-image: image(url("/usr/share/wlogout/w-icons/suspend.png"));
+    background-image: url("file:///usr/share/wlogout/w-icons/suspend.png");
 }
 #reboot {
-    background-image: image(url("/usr/share/wlogout/w-icons/reboot.png"));
+    background-image: url("file:///usr/share/wlogout/w-icons/reboot.png");
 }
 #shutdown {
-    background-image: image(url("/usr/share/wlogout/w-icons/shutdown.png"));
+    background-image: url("file:///usr/share/wlogout/w-icons/shutdown.png");
 }
 
 
